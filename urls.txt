@@ -1,0 +1,7 @@
+https://api.linceo.academy/health
+https://app.linceo.academy
+https://admin.linceo.academy
+https://linceo.academy
+https://app.hubana.es
+https://vikunja.froghub.es
+https://n8n.froghub.es
